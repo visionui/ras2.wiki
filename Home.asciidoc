@@ -1,0 +1,3 @@
+Welcome to the ras2 wiki!
+
+[[Install Pilight]]
