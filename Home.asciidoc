@@ -1,3 +1,38 @@
 Welcome to the ras2 wiki!
 
 [[Install Pilight]]
+    1  apt-get install
+    2  apt-get update
+    3  apt-get upgrade
+    4  apt-get clean
+    5  df
+    6  du -a | sort
+    7  cd /
+    8  du -a | sort
+    9  du -a | sort | more
+   10  du -a | sort -i
+   11  df
+   12  leafpad /etc/apt/sources.list
+   13  vi m/etc/apt/sources.list
+   14  vim /etc/apt/sources.list
+   15  vi /etc/apt/sources.list
+   16  wget -0 - https://apt.pilight.org/pilight.kev | apt-key add -
+   17  vi /etc/apt/sources.list
+   18  wget -0 - https://apt.pilight.org/pilight.kev | apt-key add
+   19  wget -0 - https://apt.pilight.org/pilight.kev | apt-key add -
+   20  wget -O - https://apt.pilight.org/pilight.kev | apt-key add -
+   21  wget -O - https://apt.pilight.org/pilight.key | apt-key add -
+   22  apt-get update
+   23  apt-get update
+   24  apt-get update
+   25  apt-get install
+   26  apt-get update
+   27  apt-get apt-transport-https
+   28  apt-get get apt-transport-https
+   29  apt-get install apt-transport-https
+   30  apt-get install
+   31  apt-get update
+   32  apt-get install pilight
+   33  apt-get clean
+   34  history
+
